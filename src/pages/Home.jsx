@@ -4,10 +4,33 @@ import WhyChooseUs from "../components/home/WhyChooseUs";
 import DestinationsShowcase from "../components/home/DestinationsShowcase";
 import Testimonials from "../components/home/Testimonials";
 import CTA from "../components/home/CTA";
+import SEO from "../components/common/SEO";
+import { buildOrganizationSchema } from "../utils/seoSchemas";
 
 const Home = () => {
+  const structuredData = [
+    buildOrganizationSchema(),
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: "Safar Junction",
+      url: "https://safarjunction.com",
+      potentialAction: {
+        "@type": "SearchAction",
+        target: "https://safarjunction.com/packages?search={search_term_string}",
+        "query-input": "required name=search_term_string",
+      },
+    },
+  ];
+
   return (
     <>
+      <SEO
+        title="Best Travel Agency for Tour Packages in India"
+        description="Safar Junction offers domestic tours, international holidays, honeymoon packages, pilgrimage trips and custom travel plans from Noida, India."
+        keywords="Safar Junction, travel agency in Noida, tour packages India, honeymoon packages, international tour packages, pilgrimage packages"
+        structuredData={structuredData}
+      />
       <Hero />
       <FeaturedPackages />
       <WhyChooseUs />

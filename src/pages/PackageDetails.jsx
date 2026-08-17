@@ -12,6 +12,8 @@ import {
 import { packagesData } from "../data/packagesData";
 import PackageCard from "../components/packages/PackageCard";
 import { useTheme } from "../context/ThemeContext";
+import SEO from "../components/common/SEO";
+import { buildBreadcrumbSchema } from "../utils/seoSchemas";
 
 const PackageDetails = () => {
   const { id } = useParams();
@@ -77,9 +79,50 @@ Please share complete details.`;
     ? "bg-[#F8FAFC] text-[#071C2F]"
     : "bg-[#071C2F] text-white";
   const mutedText = isLight ? "text-gray-600" : "text-gray-200";
+  const numericPrice = packageItem.price.replace(/[^\d]/g, "");
+  const structuredData = [
+    buildBreadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Packages", path: "/packages" },
+      { name: packageItem.title, path: `/packages/${packageItem.slug}` },
+    ]),
+    {
+      "@context": "https://schema.org",
+      "@type": "TouristTrip",
+      name: packageItem.title,
+      description: packageItem.description,
+      image: packageItem.image,
+      touristType: packageItem.category,
+      itinerary: packageItem.itinerary.map((day) => ({
+        "@type": "ItemList",
+        name: day.day,
+        description: `${day.title}: ${day.details}`,
+      })),
+      offers: {
+        "@type": "Offer",
+        priceCurrency: "INR",
+        price: numericPrice || undefined,
+        availability: "https://schema.org/InStock",
+        url: `https://safarjunction.com/packages/${packageItem.slug}`,
+      },
+      provider: {
+        "@type": "TravelAgency",
+        name: "Safar Junction",
+        telephone: "+91 88821 28135",
+      },
+    },
+  ];
 
   return (
     <section className={`${pageBg} min-h-screen transition`}>
+      <SEO
+        title={`${packageItem.title} Package`}
+        description={`${packageItem.description} Get ${packageItem.duration} ${packageItem.location} travel package from ${packageItem.price} with Safar Junction.`}
+        keywords={`${packageItem.title}, ${packageItem.location} package, ${packageItem.category} tour package, ${packageItem.type} travel package, Safar Junction`}
+        image={packageItem.image}
+        type="article"
+        structuredData={structuredData}
+      />
       {/* Banner */}
       <div className={`relative min-h-[70vh] overflow-hidden ${bannerBg}`}>
         <img

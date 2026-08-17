@@ -93,7 +93,7 @@ const DestinationsShowcase = () => {
                 src={item.image}
                 alt={item.name}
                 className={`w-full object-cover group-hover:scale-110 transition duration-700 ${
-                  index === 0 ? "h-[460px]" : "h-[460px] lg:h-[360px]"
+                  index === 0 ? "h-[460px]" : "h-115 lg:h-90"
                 }`}
               />
 

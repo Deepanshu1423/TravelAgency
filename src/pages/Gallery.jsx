@@ -2,6 +2,8 @@ import { useMemo, useState } from "react";
 import { FaMapMarkerAlt, FaSearchPlus, FaTimes } from "react-icons/fa";
 import { galleryData } from "../data/galleryData";
 import { useTheme } from "../context/ThemeContext";
+import SEO from "../components/common/SEO";
+import { buildBreadcrumbSchema } from "../utils/seoSchemas";
 
 const Gallery = () => {
   const { theme } = useTheme();
@@ -22,6 +24,20 @@ const Gallery = () => {
 
     return galleryData.filter((item) => item.category === selectedCategory);
   }, [selectedCategory]);
+  const structuredData = [
+    buildBreadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Gallery", path: "/gallery" },
+    ]),
+    {
+      "@context": "https://schema.org",
+      "@type": "ImageGallery",
+      name: "Safar Junction Travel Gallery",
+      description:
+        "Travel photos from Safar Junction destinations, holidays and tour experiences.",
+      image: galleryData.map((item) => item.image),
+    },
+  ];
 
   return (
     <section
@@ -29,6 +45,12 @@ const Gallery = () => {
         isLight ? "bg-[#F8FAFC]" : "bg-[#FFF8E7]"
       }`}
     >
+      <SEO
+        title="Travel Gallery"
+        description="View Safar Junction travel gallery with destination photos, holiday memories, pilgrimage tours, beach trips and international travel experiences."
+        keywords="Safar Junction gallery, travel photos, holiday photos, destination gallery, tour memories"
+        structuredData={structuredData}
+      />
       {/* Top Banner */}
       <div
         className={`relative px-5 pt-32 pb-24 overflow-hidden ${

@@ -7,6 +7,8 @@ import {
   FaWhatsapp,
 } from "react-icons/fa";
 import { useTheme } from "../context/ThemeContext";
+import SEO from "../components/common/SEO";
+import { buildBreadcrumbSchema, buildOrganizationSchema } from "../utils/seoSchemas";
 
 const Contact = () => {
   const { theme } = useTheme();
@@ -80,9 +82,22 @@ Message: ${formData.message || "Please share package details."}`;
     ? "bg-white text-[#071C2F]"
     : "bg-[#071C2F] text-white";
   const mutedText = isLight ? "text-gray-600" : "text-gray-300";
+  const structuredData = [
+    buildOrganizationSchema(),
+    buildBreadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Contact", path: "/contact" },
+    ]),
+  ];
 
   return (
     <section className={`${pageBg} min-h-screen transition`}>
+      <SEO
+        title="Contact Safar Junction Travel Agency"
+        description="Contact Safar Junction in Noida for domestic tours, international holidays, honeymoon packages, pilgrimage trips and custom travel planning."
+        keywords="contact Safar Junction, travel agency Noida, tour package enquiry, holiday package booking, WhatsApp travel agency"
+        structuredData={structuredData}
+      />
       {/* Top Banner */}
       <div
         className={`relative px-5 pt-32 pb-24 overflow-hidden ${bannerBg}`}

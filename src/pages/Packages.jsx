@@ -3,6 +3,8 @@ import { FaSearch, FaTimes } from "react-icons/fa";
 import { packagesData } from "../data/packagesData";
 import PackageCard from "../components/packages/PackageCard";
 import { useTheme } from "../context/ThemeContext";
+import SEO from "../components/common/SEO";
+import { buildBreadcrumbSchema } from "../utils/seoSchemas";
 
 const Packages = () => {
   const { theme } = useTheme();
@@ -18,6 +20,23 @@ const Packages = () => {
   ];
 
   const types = ["All", ...new Set(packagesData.map((item) => item.type))];
+  const structuredData = [
+    buildBreadcrumbSchema([
+      { name: "Home", path: "/" },
+      { name: "Packages", path: "/packages" },
+    ]),
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      name: "Safar Junction Travel Packages",
+      itemListElement: packagesData.map((item, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        name: item.title,
+        url: `https://safarjunction.com/packages/${item.slug}`,
+      })),
+    },
+  ];
 
   const filteredPackages = useMemo(() => {
     return packagesData.filter((item) => {
@@ -50,6 +69,12 @@ const Packages = () => {
         isLight ? "bg-[#F8FAFC]" : "bg-[#FFF8E7]"
       }`}
     >
+      <SEO
+        title="Tour Packages in India and Abroad"
+        description="Browse Safar Junction travel packages including domestic tours, international holidays, pilgrimage yatra, honeymoon trips, family vacations and adventure packages."
+        keywords="tour packages, domestic tour packages, international holiday packages, pilgrimage yatra packages, honeymoon packages, family tour packages"
+        structuredData={structuredData}
+      />
       {/* Top Banner */}
       <div
         className={`relative px-5 pt-32 pb-24 overflow-hidden ${
