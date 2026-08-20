@@ -235,7 +235,7 @@ const Footer = () => {
             isLight ? "border-[#071C2F]/10" : "border-white/10"
           } flex flex-col md:flex-row items-center justify-between gap-4 text-sm ${mutedText}`}
         >
-          <p>© 2026 Safar Junction. All rights reserved.</p>
+          <p>© 2025 Safar Junction. All rights reserved.</p>
 
           <div className="flex gap-5">
             <span className="hover:text-[#D4AF37] transition cursor-pointer">
