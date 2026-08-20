@@ -6,7 +6,7 @@ import {
   FaStar,
   FaWhatsapp,
 } from "react-icons/fa";
-import { useTheme } from "../../context/ThemeContext";
+import { useTheme } from "../../context/useTheme";
 
 const PackageCard = ({ item }) => {
   const { theme } = useTheme();
@@ -37,6 +37,10 @@ const PackageCard = ({ item }) => {
           src={item.image}
           alt={item.title}
           className="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+          loading="lazy"
+          decoding="async"
+          width="850"
+          height="420"
         />
 
         <div className="absolute inset-0 bg-gradient-to-t from-[#071C2F]/85 via-transparent to-transparent"></div>

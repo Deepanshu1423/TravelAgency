@@ -6,7 +6,7 @@ import {
   FaUser,
   FaWhatsapp,
 } from "react-icons/fa";
-import { useTheme } from "../context/ThemeContext";
+import { useTheme } from "../context/useTheme";
 import SEO from "../components/common/SEO";
 import { buildBreadcrumbSchema, buildOrganizationSchema } from "../utils/seoSchemas";
 
@@ -108,7 +108,7 @@ Message: ${formData.message || "Please share package details."}`;
           }`}
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1600&q=80')",
+              "url('https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1000&q=50')",
           }}
         ></div>
 

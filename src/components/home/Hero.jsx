@@ -1,7 +1,7 @@
-import { motion } from "framer-motion";
+
 import { Link } from "react-router-dom";
 import { FaMapMarkedAlt, FaStar, FaWhatsapp } from "react-icons/fa";
-import { useTheme } from "../../context/ThemeContext";
+import { useTheme } from "../../context/useTheme";
 
 const Hero = () => {
   const { theme } = useTheme();
@@ -20,7 +20,7 @@ const Hero = () => {
         }`}
         style={{
           backgroundImage:
-            "url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1800&q=80')",
+            "url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1100&q=50')",
         }}
       ></div>
 
@@ -46,20 +46,14 @@ const Hero = () => {
         <div className="grid grid-cols-[1.05fr_0.95fr] lg:grid-cols-2 gap-4 sm:gap-8 lg:gap-12 items-center w-full">
           {/* Left Content */}
           <div>
-            <motion.p
-              initial={{ opacity: 0, y: 24 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.7 }}
+            <p
               className="inline-flex items-center gap-2 text-[#D4AF37] uppercase tracking-[0.18em] sm:tracking-[0.25em] text-[10px] sm:text-xs md:text-sm font-semibold mb-4 sm:mb-5"
             >
               <FaMapMarkedAlt />
               Premium Travel Agency
-            </motion.p>
+            </p>
 
-            <motion.h1
-              initial={{ opacity: 0, y: 35 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.15 }}
+            <h1
               className="hero-premium-title text-3xl sm:text-4xl md:text-6xl lg:text-7xl font-bold leading-tight"
             >
               <span
@@ -81,24 +75,18 @@ const Hero = () => {
               >
                 With Us
               </span>
-            </motion.h1>
+            </h1>
 
-            <motion.p
-              initial={{ opacity: 0, y: 28 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.3 }}
+            <p
               className={`mt-4 sm:mt-6 hidden sm:block text-base md:text-lg leading-8 max-w-2xl ${
                 isLight ? "text-gray-600" : "text-gray-200"
               }`}
             >
               Explore handpicked destinations, luxury stays, pilgrimage tours,
               honeymoon trips and family holidays with Safar Junction.
-            </motion.p>
+            </p>
 
-            <motion.div
-              initial={{ opacity: 0, y: 28 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.45 }}
+            <div
               className="mt-6 sm:mt-9 flex flex-col sm:flex-row gap-3 sm:gap-4"
             >
               <Link
@@ -118,13 +106,10 @@ const Hero = () => {
               >
                 Plan Your Trip
               </Link>
-            </motion.div>
+            </div>
 
             {/* Stats */}
-            <motion.div
-              initial={{ opacity: 0, y: 28 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.6 }}
+            <div
               className="mt-6 sm:mt-12 grid grid-cols-3 gap-2 sm:gap-4 max-w-xl"
             >
               {[
@@ -153,22 +138,21 @@ const Hero = () => {
                   </p>
                 </div>
               ))}
-            </motion.div>
+            </div>
           </div>
 
           {/* Right Floating Card */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.92, y: 35 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.9, delay: 0.35 }}
-            className="block"
-          >
+          <div className="block">
             <div className="relative">
               <div className="rounded-[1.5rem] sm:rounded-[2rem] overflow-hidden border border-[#D4AF37]/25 shadow-2xl bg-white/10 backdrop-blur-xl">
                 <img
-                  src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=900&q=80"
+                  src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=650&q=50"
                   alt="Travel experience"
                   className="w-full h-[260px] sm:h-[360px] md:h-[440px] lg:h-[520px] object-cover"
+                  width="650"
+                  height="520"
+                  fetchPriority="high"
+                  decoding="async"
                 />
 
                 <div className="absolute inset-0 bg-gradient-to-t from-[#071C2F]/85 via-transparent to-transparent"></div>
@@ -211,7 +195,7 @@ const Hero = () => {
                 <h4 className="text-lg sm:text-2xl font-bold">₹9,999</h4>
               </div>
             </div>
-          </motion.div>
+          </div>
         </div>
       </div>
     </section>

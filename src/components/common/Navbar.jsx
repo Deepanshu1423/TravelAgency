@@ -41,7 +41,13 @@ const Navbar = () => {
           className="flex items-center gap-3"
         >
           <div className="brand-logo-circle">
-            <img src="/logo/safar-logo.jpeg" alt="Safar Junction Logo" />
+            <img
+              src="/logo/safar-logo.jpeg"
+              alt="Safar Junction Logo"
+              width="48"
+              height="48"
+              decoding="async"
+            />
           </div>
 
           <div className="leading-tight">

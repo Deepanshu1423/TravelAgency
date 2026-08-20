@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { FaArrowRight, FaMapMarkerAlt } from "react-icons/fa";
-import { useTheme } from "../../context/ThemeContext";
+import { useTheme } from "../../context/useTheme";
 
 const DestinationsShowcase = () => {
   const { theme } = useTheme();
@@ -12,28 +12,28 @@ const DestinationsShowcase = () => {
       location: "Uttarakhand",
       tag: "Pilgrimage",
       image:
-        "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=700&q=50",
     },
     {
       name: "Goa",
       location: "India",
       tag: "Beach",
       image:
-        "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=700&q=50",
     },
     {
       name: "Dubai",
       location: "UAE",
       tag: "International",
       image:
-        "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=50",
     },
     {
       name: "Maldives",
       location: "Island",
       tag: "Honeymoon",
       image:
-        "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1000&q=80",
+        "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=700&q=50",
     },
   ];
 
@@ -95,6 +95,10 @@ const DestinationsShowcase = () => {
                 className={`w-full object-cover group-hover:scale-110 transition duration-700 ${
                   index === 0 ? "h-[460px]" : "h-115 lg:h-90"
                 }`}
+                loading="lazy"
+                decoding="async"
+                width="700"
+                height={index === 0 ? "460" : "360"}
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-[#071C2F]/95 via-[#071C2F]/25 to-transparent"></div>

@@ -1,7 +1,7 @@
 import { useMemo, useState } from "react";
 import { FaMapMarkerAlt, FaSearchPlus, FaTimes } from "react-icons/fa";
 import { galleryData } from "../data/galleryData";
-import { useTheme } from "../context/ThemeContext";
+import { useTheme } from "../context/useTheme";
 import SEO from "../components/common/SEO";
 import { buildBreadcrumbSchema } from "../utils/seoSchemas";
 
@@ -63,7 +63,7 @@ const Gallery = () => {
           }`}
           style={{
             backgroundImage:
-              "url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80')",
+              "url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=50')",
           }}
         ></div>
 
@@ -168,6 +168,10 @@ const Gallery = () => {
                 className={`w-full object-cover group-hover:scale-110 transition duration-700 ${
                   index === 1 || index === 5 ? "h-[520px]" : "h-72"
                 }`}
+                loading="lazy"
+                decoding="async"
+                width="700"
+                height={index === 1 || index === 5 ? "520" : "288"}
               />
 
               <div className="absolute inset-0 bg-gradient-to-t from-[#071C2F]/90 via-[#071C2F]/20 to-transparent opacity-90"></div>
@@ -210,6 +214,7 @@ const Gallery = () => {
               src={selectedImage.image}
               alt={selectedImage.title}
               className="w-full max-h-[75vh] object-cover rounded-[2rem] shadow-2xl"
+              decoding="async"
             />
 
             <div className="mt-5 text-white text-center">

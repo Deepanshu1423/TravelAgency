@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { FaArrowRight, FaWhatsapp } from "react-icons/fa";
-import { useTheme } from "../../context/ThemeContext";
+import { useTheme } from "../../context/useTheme";
 
 const CTA = () => {
   const { theme } = useTheme();
@@ -41,7 +41,7 @@ const CTA = () => {
             }`}
             style={{
               backgroundImage:
-                "url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80')",
+                "url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=50')",
             }}
           ></div>
 

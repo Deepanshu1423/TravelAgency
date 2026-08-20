@@ -11,7 +11,7 @@ import {
 } from "react-icons/fa";
 import { packagesData } from "../data/packagesData";
 import PackageCard from "../components/packages/PackageCard";
-import { useTheme } from "../context/ThemeContext";
+import { useTheme } from "../context/useTheme";
 import SEO from "../components/common/SEO";
 import { buildBreadcrumbSchema } from "../utils/seoSchemas";
 
@@ -131,6 +131,10 @@ Please share complete details.`;
           className={`absolute inset-0 w-full h-full object-cover ${
             isLight ? "opacity-20" : "opacity-35"
           }`}
+          width="850"
+          height="560"
+          fetchPriority="high"
+          decoding="async"
         />
 
         <div

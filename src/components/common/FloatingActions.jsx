@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { FaArrowUp, FaWhatsapp } from "react-icons/fa";
-import { useTheme } from "../../context/ThemeContext";
+import { useTheme } from "../../context/useTheme";
 
 const FloatingActions = () => {
   const { theme } = useTheme();

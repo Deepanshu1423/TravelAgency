@@ -5,7 +5,7 @@ export const galleryData = [
     category: "Pilgrimage",
     location: "Uttarakhand",
     image:
-      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=700&q=50",
   },
   {
     id: 2,
@@ -13,7 +13,7 @@ export const galleryData = [
     category: "Beach",
     location: "Goa",
     image:
-      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=700&q=50",
   },
   {
     id: 3,
@@ -21,7 +21,7 @@ export const galleryData = [
     category: "International",
     location: "Dubai",
     image:
-      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=50",
   },
   {
     id: 4,
@@ -29,7 +29,7 @@ export const galleryData = [
     category: "Honeymoon",
     location: "Maldives",
     image:
-      "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=700&q=50",
   },
   {
     id: 5,
@@ -37,7 +37,7 @@ export const galleryData = [
     category: "Family",
     location: "Rajasthan",
     image:
-      "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=700&q=50",
   },
   {
     id: 6,
@@ -45,7 +45,7 @@ export const galleryData = [
     category: "Adventure",
     location: "Himachal Pradesh",
     image:
-      "https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=700&q=50",
   },
   {
     id: 7,
@@ -53,7 +53,7 @@ export const galleryData = [
     category: "Adventure",
     location: "India",
     image:
-      "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=700&q=50",
   },
   {
     id: 8,
@@ -61,7 +61,7 @@ export const galleryData = [
     category: "Beach",
     location: "India",
     image:
-      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=50",
   },
   {
     id: 9,
@@ -69,6 +69,6 @@ export const galleryData = [
     category: "Family",
     location: "World",
     image:
-      "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=700&q=50",
   },
 ];

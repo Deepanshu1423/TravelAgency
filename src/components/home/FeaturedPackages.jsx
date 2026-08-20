@@ -8,7 +8,7 @@ import "swiper/css/pagination";
 
 import { packagesData } from "../../data/packagesData";
 import PackageCard from "../packages/PackageCard";
-import { useTheme } from "../../context/ThemeContext";
+import { useTheme } from "../../context/useTheme";
 
 const FeaturedPackages = () => {
   const { theme } = useTheme();

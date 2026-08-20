@@ -8,7 +8,7 @@ import {
   FaWhatsapp,
   FaArrowRight,
 } from "react-icons/fa";
-import { useTheme } from "../../context/ThemeContext";
+import { useTheme } from "../../context/useTheme";
 
 const Footer = () => {
   const { theme } = useTheme();
@@ -80,7 +80,14 @@ const Footer = () => {
           <div>
             <Link to="/" className="flex items-center gap-3">
               <div className="brand-logo-circle footer-logo-circle">
-                <img src="/logo/safar-logo.jpeg" alt="Safar Junction Logo" />
+                <img
+                  src="/logo/safar-logo.jpeg"
+                  alt="Safar Junction Logo"
+                  width="48"
+                  height="48"
+                  loading="lazy"
+                  decoding="async"
+                />
               </div>
 
               <div>

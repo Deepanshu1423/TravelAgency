@@ -7,10 +7,10 @@ export const packagesData = [
     category: "Pilgrimage",
     type: "Domestic",
     duration: "5 Days / 4 Nights",
-    price: "₹12,999",
+    price: "Rs. 12,999",
     rating: 4.8,
     image:
-      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=850&q=50",
     description:
       "Experience a peaceful spiritual journey to Kedarnath with comfortable stays and guided support.",
     overview:
@@ -69,39 +69,45 @@ export const packagesData = [
     location: "Goa, India",
     category: "Beach",
     type: "Domestic",
-    duration: "4 Days / 3 Nights",
-    price: "₹15,999",
+    duration: "5 Days / 4 Nights",
+    price: "Rs. 31,500",
     rating: 4.7,
     image:
-      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=850&q=50",
     description:
-      "Enjoy beaches, nightlife, water sports and relaxing resort stays with your friends or family.",
+      "Enjoy Goa beaches, forts, river cruise, nightlife, heritage walks and relaxed coastal moments.",
     overview:
-      "This Goa package is perfect for travellers who want beaches, nightlife, sightseeing and relaxation in one trip. It includes comfortable stay, local sightseeing and enough free time to explore Goa.",
+      "This 5-day Goa package is perfect for travellers who want North Goa beaches, Panaji experiences, South Goa heritage, nightlife, shopping and optional adventure or relaxation in one well-balanced trip.",
     itinerary: [
       {
         day: "Day 1",
-        title: "Arrival in Goa",
+        title: "Arrival & Sunset on the River",
         details:
-          "Arrive in Goa, check in to hotel and spend the evening at leisure near the beach.",
+          "Arrive at Dabolim or Mopa Airport by morning flight and check into your hotel, ideally in North Goa. In the evening, head to Panaji for a Mandovi River sunset cruise with live folk music and dance, then explore Tito's Lane at Baga. Overnight at hotel.",
       },
       {
         day: "Day 2",
-        title: "North Goa Sightseeing",
+        title: "North Goa - Forts & Beaches",
         details:
-          "Visit popular beaches, forts, cafes and local markets in North Goa.",
+          "Visit Fort Aguada for panoramic sea views, then enjoy beach hopping through Calangute and Baga Beach. In the evening, watch the sunset from Chapora Fort overlooking Vagator Beach. If it is Wednesday, explore Anjuna Flea Market for clothes and souvenirs. Overnight at hotel.",
       },
       {
         day: "Day 3",
-        title: "South Goa Sightseeing",
+        title: "South Goa - Heritage & Culture",
         details:
-          "Explore churches, temples, beaches and peaceful spots of South Goa.",
+          "After breakfast, drive towards South Goa and explore Old Goa, including the Basilica of Bom Jesus and Se Cathedral. Later, walk through Fontainhas, Panjim's Latin Quarter, and relax at Miramar Beach or Dona Paula Bay in the evening.",
       },
       {
         day: "Day 4",
-        title: "Departure",
+        title: "Adventure or Serenity",
         details:
-          "Check out from hotel and proceed for your return journey with beautiful memories.",
+          "Choose a Dudhsagar Waterfalls day trip with jeep safari through Bhagwan Mahavir Wildlife Sanctuary and an optional spice plantation lunch at additional cost, or relax at Palolem Beach with kayaking, dolphin spotting and a sunset visit to Cabo de Rama Fort.",
+      },
+      {
+        day: "Day 5",
+        title: "Leisure & Departure",
+        details:
+          "Enjoy a slow breakfast at the hotel. Later, do last-minute shopping at Panjim Market for cashews and local Feni before heading to the airport.",
       },
     ],
     inclusions: [
@@ -122,55 +128,47 @@ export const packagesData = [
   {
     id: 3,
     slug: "dubai-tour",
-    title: "Dubai Luxury Tour",
+    title: "Dubai Tour Package",
     location: "Dubai, UAE",
     category: "International",
     type: "International",
-    duration: "6 Days / 5 Nights",
-    price: "₹58,999",
+    duration: "5 Days / 4 Nights",
+    price: "Rs. 23,900",
     rating: 4.9,
     image:
-      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=850&q=50",
     description:
-      "Explore Dubai city, desert safari, luxury shopping, Burj Khalifa and premium experiences.",
+      "Explore Dubai with private airport transfers, Marina dinner cruise, city tour, Burj Khalifa and desert safari.",
     overview:
-      "Dubai Luxury Tour is designed for travellers who want a premium international experience. The package includes city sightseeing, desert safari, shopping time and iconic attractions.",
+      "This Dubai package is designed for travellers who want a compact international getaway with key experiences included, from Marina cruise dinner and Dubai city tour to Burj Khalifa and desert safari.",
     itinerary: [
       {
         day: "Day 1",
         title: "Arrival in Dubai",
         details:
-          "Arrive in Dubai, transfer to hotel and relax. Evening free for leisure.",
+          "Arrive at Dubai International Airport and transfer to your Dubai hotel by private vehicle.",
       },
       {
         day: "Day 2",
-        title: "Dubai City Tour",
-        details:
-          "Explore Dubai city attractions including famous landmarks and photo stops.",
+        title: "Marina Show Cruise with Dinner",
+        details: "Enjoy an evening Marina show cruise with dinner on SIC basis.",
       },
       {
         day: "Day 3",
-        title: "Burj Khalifa & Dubai Mall",
+        title: "Dubai City Tour & Burj Khalifa",
         details:
-          "Visit Dubai Mall and enjoy Burj Khalifa experience as per package plan.",
+          "Proceed for a half-day Dubai city tour followed by Burj Khalifa 124th floor non-prime time entry on SIC basis.",
       },
       {
         day: "Day 4",
         title: "Desert Safari",
-        details:
-          "Enjoy desert safari, dune bashing, cultural show and dinner experience.",
+        details: "Enjoy desert safari with BBQ dinner on SIC basis.",
       },
       {
         day: "Day 5",
-        title: "Leisure / Shopping",
-        details:
-          "Free day for shopping, optional activities or local exploration.",
-      },
-      {
-        day: "Day 6",
         title: "Departure",
         details:
-          "Check out and transfer to airport for return journey.",
+          "Check out from Dubai hotel and transfer to Dubai International Airport by private vehicle.",
       },
     ],
     inclusions: [
@@ -196,10 +194,10 @@ export const packagesData = [
     category: "Adventure",
     type: "Domestic",
     duration: "5 Days / 4 Nights",
-    price: "₹13,999",
+    price: "Rs. 13,999",
     rating: 4.6,
     image:
-      "https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=850&q=50",
     description:
       "Enjoy mountains, rivers, adventure activities, scenic stays and unforgettable Himachal views.",
     overview:
@@ -208,8 +206,7 @@ export const packagesData = [
       {
         day: "Day 1",
         title: "Arrival in Manali",
-        details:
-          "Reach Manali, check in to hotel and relax after your journey.",
+        details: "Reach Manali, check in to hotel and relax after your journey.",
       },
       {
         day: "Day 2",
@@ -220,20 +217,17 @@ export const packagesData = [
       {
         day: "Day 3",
         title: "Solang Valley",
-        details:
-          "Enjoy scenic views and adventure activities at Solang Valley.",
+        details: "Enjoy scenic views and adventure activities at Solang Valley.",
       },
       {
         day: "Day 4",
         title: "Leisure Day",
-        details:
-          "Free day for cafes, shopping or optional sightseeing.",
+        details: "Free day for cafes, shopping or optional sightseeing.",
       },
       {
         day: "Day 5",
         title: "Departure",
-        details:
-          "Check out and start your return journey.",
+        details: "Check out and start your return journey.",
       },
     ],
     inclusions: [
@@ -259,10 +253,10 @@ export const packagesData = [
     category: "Honeymoon",
     type: "International",
     duration: "5 Days / 4 Nights",
-    price: "₹74,999",
+    price: "Rs. 74,999",
     rating: 4.9,
     image:
-      "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=850&q=50",
     description:
       "A romantic luxury escape with beach villas, blue waters and peaceful island experiences.",
     overview:
@@ -271,32 +265,27 @@ export const packagesData = [
       {
         day: "Day 1",
         title: "Arrival in Maldives",
-        details:
-          "Arrive in Maldives and transfer to your resort.",
+        details: "Arrive in Maldives and transfer to your resort.",
       },
       {
         day: "Day 2",
         title: "Leisure at Resort",
-        details:
-          "Enjoy beach, resort activities and beautiful island views.",
+        details: "Enjoy beach, resort activities and beautiful island views.",
       },
       {
         day: "Day 3",
         title: "Water Activities",
-        details:
-          "Enjoy optional water sports and couple experiences.",
+        details: "Enjoy optional water sports and couple experiences.",
       },
       {
         day: "Day 4",
         title: "Romantic Leisure Day",
-        details:
-          "Spend quality time at resort and enjoy sunset views.",
+        details: "Spend quality time at resort and enjoy sunset views.",
       },
       {
         day: "Day 5",
         title: "Departure",
-        details:
-          "Check out and transfer to airport.",
+        details: "Check out and transfer to airport.",
       },
     ],
     inclusions: [
@@ -322,10 +311,10 @@ export const packagesData = [
     category: "Family",
     type: "Domestic",
     duration: "3 Days / 2 Nights",
-    price: "₹9,999",
+    price: "Rs. 9,999",
     rating: 4.5,
     image:
-      "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=850&q=50",
     description:
       "Explore forts, palaces, culture, shopping streets and royal heritage with your family.",
     overview:
@@ -340,14 +329,12 @@ export const packagesData = [
       {
         day: "Day 2",
         title: "Jaipur Sightseeing",
-        details:
-          "Visit Amber Fort, City Palace, Hawa Mahal and Jantar Mantar.",
+        details: "Visit Amber Fort, City Palace, Hawa Mahal and Jantar Mantar.",
       },
       {
         day: "Day 3",
         title: "Departure",
-        details:
-          "Check out and proceed for return journey.",
+        details: "Check out and proceed for return journey.",
       },
     ],
     inclusions: [
@@ -362,6 +349,131 @@ export const packagesData = [
       "Lunch and dinner",
       "Personal expenses",
       "Guide charges",
+      "Anything not mentioned in inclusions",
+    ],
+  },
+  {
+    id: 7,
+    slug: "kashmir-srinagar-tour",
+    title: "Kashmir Srinagar Tour",
+    location: "Srinagar, Kashmir",
+    category: "Family",
+    type: "Domestic",
+    duration: "5 Days / 4 Nights",
+    price: "Rs. 20,900",
+    rating: 4.8,
+    image:
+      "https://images.unsplash.com/photo-1595815771614-ade9d652a65d?auto=format&fit=crop&w=850&q=50",
+    description:
+      "Discover Srinagar, Sonmarg, Gulmarg and Pahalgam with Shikara ride, valleys, gardens and mountain views.",
+    overview:
+      "This Kashmir package covers Srinagar local sightseeing, Dal Lake Shikara ride, Sonmarg, Gulmarg and Pahalgam excursions with comfortable stays and scenic transfers.",
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Arrive in Srinagar & Local Sightseeing",
+        details:
+          "On arrival at Srinagar Airport, meet our representative and proceed for local sightseeing. Visit Nishat Garden, Shalimar Garden and Shankaracharya Temple, enjoy a scenic drive along Dal Lake Boulevard and experience a 1-hour Shikara ride. Later, check in to a traditional houseboat for dinner and overnight stay.",
+      },
+      {
+        day: "Day 2",
+        title: "Srinagar - Sonmarg - Srinagar",
+        details:
+          "After breakfast, proceed for a full-day excursion to Sonmarg, the Meadow of Gold. Explore the landscapes, visit Zero Point by local union cab at your own expense, and enjoy optional activities such as horse riding or Thajiwas Glacier visit. Return to Srinagar for overnight stay.",
+      },
+      {
+        day: "Day 3",
+        title: "Srinagar - Gulmarg - Srinagar",
+        details:
+          "After breakfast, drive to Gulmarg, the Meadow of Flowers. Enjoy the beautiful surroundings, optional Gondola Cable Car Ride subject to weather and availability, or spend time in the meadows with panoramic mountain views. Return to Srinagar for dinner and overnight stay.",
+      },
+      {
+        day: "Day 4",
+        title: "Srinagar - Pahalgam - Srinagar",
+        details:
+          "After breakfast, leave for a full-day excursion to Pahalgam. En route, visit Awantipura Ruins, saffron fields and a cricket bat factory. In Pahalgam, explore Aru Valley, Betaab Valley and Chandanwari by local union cab at your own expense. Return to Srinagar for overnight stay.",
+      },
+      {
+        day: "Day 5",
+        title: "Srinagar Airport Departure",
+        details:
+          "After breakfast, check out from the hotel and transfer to Srinagar Airport for your onward journey with unforgettable Kashmir memories.",
+      },
+    ],
+    inclusions: [
+      "Hotel and houseboat accommodation",
+      "Daily breakfast and dinner",
+      "Airport pickup and drop",
+      "Sightseeing as per itinerary",
+      "Travel assistance",
+    ],
+    exclusions: [
+      "Flight tickets",
+      "Local union cab charges",
+      "Gondola tickets and optional activities",
+      "Personal expenses",
+      "Anything not mentioned in inclusions",
+    ],
+  },
+  {
+    id: 8,
+    slug: "andaman-island-tour",
+    title: "Andaman Island Tour",
+    location: "Port Blair & Havelock Island",
+    category: "Beach",
+    type: "Domestic",
+    duration: "5 Days / 4 Nights",
+    price: "Rs. 20,999",
+    rating: 4.7,
+    image:
+      "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?auto=format&fit=crop&w=850&q=50",
+    description:
+      "Explore Port Blair, Havelock, Radhanagar Beach, Elephant Beach, Kala Pathar and Cellular Jail.",
+    overview:
+      "This Andaman Island package blends beach leisure, island transfers, historic Cellular Jail, Radhanagar Beach, Elephant Beach coral experience and a relaxed Port Blair departure.",
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Arrival in Port Blair",
+        details:
+          "Arrive in Port Blair and meet our representative. Transfer to your hotel for rest, then visit Corbyns Cove Beach and Cellular Jail. In the evening, watch the Light and Sound Show at Cellular Jail.",
+      },
+      {
+        day: "Day 2",
+        title: "Port Blair - Havelock Island",
+        details:
+          "Check out with packed breakfast and board the ferry to Havelock Island. On arrival, transfer to your hotel or beachside resort. Later, visit Radhanagar Beach and enjoy the white sand shore. Carry extra clothes if you plan to get into the water.",
+      },
+      {
+        day: "Day 3",
+        title: "Havelock Island Beach & Activities",
+        details:
+          "After breakfast, proceed to Elephant Beach by boat. The ride takes around 45 minutes. Enjoy the coral reef and colourful underwater marine life. Carry snacks, drinking water and a changing dress for the day trip. Return to the resort after the tour.",
+      },
+      {
+        day: "Day 4",
+        title: "Havelock - Port Blair",
+        details:
+          "After breakfast, check out and proceed to Kala Pathar Beach by road. Later, catch the ferry back to Port Blair for overnight stay.",
+      },
+      {
+        day: "Day 5",
+        title: "Departure",
+        details: "Check out and drop to the airport for your onward journey.",
+      },
+    ],
+    inclusions: [
+      "Hotel and resort accommodation",
+      "Breakfast as per plan",
+      "Ferry transfers as per itinerary",
+      "Sightseeing as per itinerary",
+      "Travel assistance",
+    ],
+    exclusions: [
+      "Flight tickets",
+      "Water sports and optional activities",
+      "Lunch and dinner unless mentioned",
+      "Personal expenses",
       "Anything not mentioned in inclusions",
     ],
   },
