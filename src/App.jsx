@@ -9,6 +9,8 @@ import Packages from "./pages/Packages";
 import PackageDetails from "./pages/PackageDetails";
 import Gallery from "./pages/Gallery";
 import Contact from "./pages/Contact";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsAndConditions from "./pages/TermsAndConditions";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function App() {
@@ -24,6 +26,11 @@ function App() {
           <Route path="/packages/:id" element={<PackageDetails />} />
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route
+            path="/terms-and-conditions"
+            element={<TermsAndConditions />}
+          />
         </Routes>
       </main>
 

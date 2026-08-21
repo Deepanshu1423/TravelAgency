@@ -245,12 +245,18 @@ const Footer = () => {
           <p>© 2025 Safar Junction. All rights reserved.</p>
 
           <div className="flex gap-5">
-            <span className="hover:text-[#D4AF37] transition cursor-pointer">
+            <Link
+              to="/privacy-policy"
+              className="hover:text-[#D4AF37] transition"
+            >
               Privacy Policy
-            </span>
-            <span className="hover:text-[#D4AF37] transition cursor-pointer">
+            </Link>
+            <Link
+              to="/terms-and-conditions"
+              className="hover:text-[#D4AF37] transition"
+            >
               Terms & Conditions
-            </span>
+            </Link>
           </div>
         </div>
       </div>
