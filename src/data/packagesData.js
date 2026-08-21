@@ -2,63 +2,84 @@ export const packagesData = [
   {
     id: 1,
     slug: "kedarnath-yatra",
-    title: "Kedarnath Yatra",
+    title: "Kedarnath Yatra 2025",
     location: "Uttarakhand, India",
     category: "Pilgrimage",
     type: "Domestic",
-    duration: "5 Days / 4 Nights",
-    price: "Rs. 12,999",
+    duration: "4 Nights / 5 Days",
+    price: "Rs. 7,999",
     rating: 4.8,
     image:
       "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=850&q=50",
     description:
-      "Experience a peaceful spiritual journey to Kedarnath with comfortable stays and guided support.",
+      "Travel from Delhi or Haridwar to Kedarnath with Guptkashi/Phata stay, trek support and meals.",
     overview:
-      "This Kedarnath Yatra package is specially designed for travellers who want a peaceful and well-managed pilgrimage experience. The package includes transport support, hotel stays, route guidance and enough time for darshan.",
+      "This Kedarnath Yatra package covers Delhi/Haridwar pickup, Guptkashi or Phata stay, Kedarnath trek, darshan time and return travel. Kedarnath top stay is arranged in camp, dormitory or dharamshala as per selected package and availability.",
+    priceOptions: [
+      {
+        title: "Camp in Kedarnath",
+        options: ["Quad Sharing: Rs. 7,999", "Triple Sharing: Rs. 8,499", "Dual Sharing: Rs. 8,999"],
+      },
+      {
+        title: "Dormitory in Kedarnath",
+        options: ["Quad Sharing: Rs. 8,499", "Triple Sharing: Rs. 8,999", "Dual Sharing: Rs. 9,499"],
+      },
+      {
+        title: "Dharamshala in Kedarnath",
+        options: ["Quad Sharing: Rs. 9,499", "Triple Sharing: Rs. 9,999", "Dual Sharing: Rs. 10,499"],
+      },
+    ],
+    paymentPolicy:
+      "Pay Rs. 3,000 per head to reserve your seat. Remaining payment must be cleared at pickup/departure. Haridwar pickup is Rs. 500 less than Delhi to Delhi pricing.",
     itinerary: [
       {
         day: "Day 1",
-        title: "Arrival in Haridwar / Rishikesh",
+        title: "Delhi/Haridwar to Phata or Guptkashi",
         details:
-          "Meet our representative, check in to hotel and attend evening Ganga Aarti if time allows.",
+          "Arrive at pickup point and depart from Delhi or Haridwar by traveller/cab. Overnight journey towards Phata or Guptkashi with Ganga Aarti in Haridwar if time allows.",
       },
       {
         day: "Day 2",
-        title: "Drive to Guptkashi",
+        title: "Reach Phata or Guptkashi",
         details:
-          "Start your scenic mountain journey towards Guptkashi. Overnight stay at hotel.",
+          "En route cover Devprayag, Dhari Devi Temple, Rudraprayag and river confluences. Reach Phata/Guptkashi, check in to hotel, dinner and overnight stay.",
       },
       {
         day: "Day 3",
-        title: "Kedarnath Darshan",
+        title: "Trek to Kedarnath",
         details:
-          "Travel towards Sonprayag/Gaurikund and proceed for Kedarnath trek or helicopter option.",
+          "After breakfast proceed to Sitapur parking. Sitapur to Gaurikund is at own expense. Start the trek from Gaurikund to Kedarnath and stay overnight at Kedarnath in camp, dormitory or dharamshala.",
       },
       {
         day: "Day 4",
-        title: "Return to Guptkashi",
+        title: "Kedarnath Darshan and Trek Down",
         details:
-          "After darshan and breakfast, return journey towards Guptkashi for overnight stay.",
+          "Visit Kedarnath Shrine early morning for darshan, then trek down to Gaurikund. Gaurikund to Sitapur is at own expense. Reach hotel for dinner and overnight stay.",
       },
       {
         day: "Day 5",
-        title: "Departure",
+        title: "Departure to Delhi or Haridwar",
         details:
-          "Drive back to Haridwar/Rishikesh with beautiful memories of the yatra.",
+          "After breakfast leave for Delhi or Haridwar. Reach Haridwar by evening and Delhi around midnight with yatra memories.",
       },
     ],
     inclusions: [
-      "Hotel accommodation",
-      "Daily breakfast and dinner",
-      "Transport as per itinerary",
-      "Basic travel assistance",
-      "Driver allowance and toll taxes",
+      "AC tempo traveller/cab transport, AC off in mountains",
+      "2 nights stay in Guptkashi/Phata",
+      "1 night stay in Kedarnath camp/dormitory/dharamshala",
+      "3 breakfasts and 3 dinners",
+      "Yatra e-pass subject to availability",
+      "Tour guide for tempo traveller group",
+      "Sightseeing and trekking as per itinerary",
     ],
     exclusions: [
-      "Personal expenses",
-      "Helicopter charges",
-      "Pony/palki charges",
-      "Any medical expenses",
+      "5% GST",
+      "Extra meals during travel",
+      "Personal expenses and room heater/hot water charges",
+      "Train fare or air fare",
+      "Entry fees, permits, camera fees and guide charges unless mentioned",
+      "Sonprayag/Sitapur to Gaurikund local expense",
+      "Trekking accessories, pony, palki or helicopter charges",
       "Anything not mentioned in inclusions",
     ],
   },
@@ -475,6 +496,385 @@ export const packagesData = [
       "Lunch and dinner unless mentioned",
       "Personal expenses",
       "Anything not mentioned in inclusions",
+    ],
+  },
+  {
+    id: 9,
+    slug: "do-dham-yatra-kedarnath-badrinath",
+    title: "Do Dham Yatra 2026",
+    location: "Kedarnath & Badrinath, Uttarakhand",
+    category: "Pilgrimage",
+    type: "Domestic",
+    duration: "5 Nights / 6 Days",
+    price: "Rs. 11,499",
+    rating: 4.8,
+    image:
+      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=850&q=50",
+    description:
+      "Cover Kedarnath and Badrinath with Delhi/Haridwar travel, Guptkashi/Phata stay, trek assistance and meals.",
+    overview:
+      "This Do Dham Yatra package covers Kedarnath Dham and Badrinath Dham with transport, stays, meals, yatra e-pass support and coordinator assistance. Kedarnath stay is arranged in camp, dharamshala or hotel category as selected.",
+    priceOptions: [
+      {
+        title: "Camp Package",
+        options: [
+          "Haridwar to Haridwar Quad: Rs. 11,499",
+          "Haridwar to Haridwar Triple: Rs. 11,999",
+          "Haridwar to Haridwar Dual: Rs. 12,999",
+          "Delhi to Delhi Quad: Rs. 11,999",
+          "Delhi to Delhi Triple: Rs. 12,499",
+          "Delhi to Delhi Dual: Rs. 13,499",
+        ],
+      },
+      {
+        title: "Dharamshala Package",
+        options: [
+          "Haridwar to Haridwar Quad: Rs. 11,999",
+          "Haridwar to Haridwar Triple: Rs. 12,499",
+          "Haridwar to Haridwar Dual: Rs. 13,499",
+          "Delhi to Delhi Quad: Rs. 12,499",
+          "Delhi to Delhi Triple: Rs. 12,999",
+          "Delhi to Delhi Dual: Rs. 13,999",
+        ],
+      },
+      {
+        title: "Hotel Package",
+        options: [
+          "Haridwar to Haridwar Quad: Rs. 12,999",
+          "Haridwar to Haridwar Triple: Rs. 13,499",
+          "Haridwar to Haridwar Dual: Rs. 14,499",
+          "Delhi to Delhi Quad: Rs. 13,499",
+          "Delhi to Delhi Triple: Rs. 13,999",
+          "Delhi to Delhi Dual: Rs. 14,999",
+        ],
+      },
+    ],
+    paymentPolicy:
+      "Pay Rs. 3,000 per head to reserve your seat. Remaining amount is payable before the trip as confirmed by Safar Junction.",
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Delhi to Haridwar Overnight Journey",
+        details:
+          "Arrive at the pickup point around 10-11 PM and start the journey from Delhi by traveller/cab towards Haridwar.",
+      },
+      {
+        day: "Day 2",
+        title: "Haridwar to Guptkashi/Phata",
+        details:
+          "Cover Haridwar Ganga Aarti if time permits. Continue via Devprayag and Rudraprayag, then check in at Guptkashi/Phata for dinner and overnight stay.",
+      },
+      {
+        day: "Day 3",
+        title: "Trek to Kedarnath",
+        details:
+          "After breakfast proceed to Sitapur parking. Sitapur to Gaurikund is at own expense. Trek to Kedarnath and stay overnight at Kedarnath top.",
+      },
+      {
+        day: "Day 4",
+        title: "Kedarnath Darshan and Return to Phata",
+        details:
+          "Early morning Kedarnath darshan, then trek down to Gaurikund. Return to Phata/Guptkashi for dinner and overnight stay.",
+      },
+      {
+        day: "Day 5",
+        title: "Depart to Badrinath",
+        details:
+          "After breakfast proceed towards Joshimath/Pandukeshwar. Enjoy sightseeing on the way and overnight stay near Badrinath.",
+      },
+      {
+        day: "Day 6",
+        title: "Badrinath Darshan and Return",
+        details:
+          "Drive to Badrinath for darshan and cover Mana Village if time allows. Depart for Haridwar/Delhi and reach by night.",
+      },
+    ],
+    inclusions: [
+      "All transfers by AC tempo traveller/taxi, AC off in mountains",
+      "Hotel stay as per selected sharing",
+      "4 breakfasts and 4 dinners",
+      "Yatra e-pass support",
+      "Coordinator assistance",
+      "Sightseeing and trekking",
+      "Trek guide to Kedarnath",
+    ],
+    exclusions: [
+      "5% GST",
+      "Extra meals during travel",
+      "Personal expenses",
+      "Train fare or air fare",
+      "Entry fees, permits, camera fees and guide charges",
+      "Rides, boating and additional sightseeing not mentioned",
+      "Any hike in fuel, tax or service charges",
+    ],
+  },
+  {
+    id: 10,
+    slug: "char-dham-yatra",
+    title: "Char Dham Yatra 2026",
+    location: "Yamunotri, Gangotri, Kedarnath & Badrinath",
+    category: "Pilgrimage",
+    type: "Domestic",
+    duration: "9 Nights / 10 Days",
+    price: "Rs. 17,999",
+    rating: 4.9,
+    image:
+      "https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=850&q=50",
+    description:
+      "Complete Char Dham Yatra covering Yamunotri, Gangotri, Kedarnath and Badrinath with meals and stays.",
+    overview:
+      "This Char Dham Yatra package is planned for pilgrims covering all four sacred dhams of Uttarakhand. The route includes Barkot/Naugaon, Uttarkashi, Guptkashi/Phata, Kedarnath, Joshimath/Pandukeshwar and Badrinath.",
+    priceOptions: [
+      {
+        title: "Camp in Kedarnath",
+        options: ["Quad Sharing: Rs. 17,999", "Triple Sharing: Rs. 18,499", "Dual Sharing: Rs. 19,999"],
+      },
+      {
+        title: "Dormitory in Kedarnath",
+        options: ["Quad Sharing: Rs. 18,999", "Triple Sharing: Rs. 19,499", "Dual Sharing: Rs. 20,499"],
+      },
+      {
+        title: "Dharamshala in Kedarnath",
+        options: ["Quad Sharing: Rs. 19,999", "Triple Sharing: Rs. 20,499", "Dual Sharing: Rs. 21,999"],
+      },
+    ],
+    paymentPolicy:
+      "Pay Rs. 3,000 per head to reserve your seat. Remaining payment must be cleared at pickup/departure. Haridwar pickup is Rs. 500 less than Delhi to Delhi pricing.",
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Delhi to Haridwar",
+        details:
+          "Arrive at pickup point around 10-11 PM and start overnight journey from Delhi to Haridwar by traveller/cab.",
+      },
+      {
+        day: "Day 2",
+        title: "Haridwar to Naugaon/Barkot",
+        details:
+          "Cover Haridwar Aarti if time permits, then proceed towards Naugaon/Barkot. Check in to hotel, dinner and overnight stay.",
+      },
+      {
+        day: "Day 3",
+        title: "Barkot - Yamunotri - Barkot",
+        details:
+          "Drive to Jankichatti/Phoolchatti and trek around 6 km to Yamunotri. Visit Yamunotri Temple, Divya Shila and Surya Kund, then return to Barkot/Naugaon.",
+      },
+      {
+        day: "Day 4",
+        title: "Barkot to Uttarkashi",
+        details:
+          "After breakfast proceed to Uttarkashi and visit Vishwanath Temple. Dinner and overnight stay at hotel.",
+      },
+      {
+        day: "Day 5",
+        title: "Uttarkashi - Gangotri - Uttarkashi",
+        details:
+          "Drive to Gangotri via Harsil and Bhagirathi River views. Visit Gangotri Temple, Surya Kund and Bhagirath Shila, then return to Uttarkashi.",
+      },
+      {
+        day: "Day 6",
+        title: "Uttarkashi to Guptkashi/Phata",
+        details:
+          "Travel towards Guptkashi/Phata via Mandakini River route. Check in, dinner and overnight stay.",
+      },
+      {
+        day: "Day 7",
+        title: "Guptkashi/Phata to Kedarnath",
+        details:
+          "Proceed to Sitapur parking, continue to Gaurikund at own expense and trek to Kedarnath. Overnight stay at Kedarnath top.",
+      },
+      {
+        day: "Day 8",
+        title: "Kedarnath to Guptkashi/Phata",
+        details:
+          "Early morning Kedarnath darshan, trek down to Gaurikund and return to hotel for dinner and overnight stay.",
+      },
+      {
+        day: "Day 9",
+        title: "Guptkashi/Phata to Joshimath/Pandukeshwar",
+        details:
+          "After breakfast depart towards Badrinath route. Check in at Joshimath/Pandukeshwar for dinner and overnight stay.",
+      },
+      {
+        day: "Day 10",
+        title: "Badrinath Darshan and Return",
+        details:
+          "Drive to Badrinath for darshan and cover Mana Village if time allows. Depart for Haridwar/Delhi and reach by night.",
+      },
+    ],
+    inclusions: [
+      "Travel by AC tempo/cab, AC off in mountains",
+      "2 nights stay in Barkot/Naugaon",
+      "2 nights stay in Uttarkashi",
+      "2 nights stay in Guptkashi/Phata",
+      "1 night stay in Kedarnath camp/dormitory/dharamshala",
+      "1 night stay in Joshimath/Pandukeshwar",
+      "8 breakfasts and 8 dinners",
+      "Yatra e-pass subject to availability",
+      "Tour guide for tempo traveller group",
+      "Sightseeing and trekking as per itinerary",
+    ],
+    exclusions: [
+      "5% GST",
+      "Extra meals during travel",
+      "Personal expenses and hot water bucket in Kedarnath",
+      "Train fare or air fare",
+      "Entry fees, permits, camera fees and guide charges",
+      "Sonprayag/Sitapur to Gaurikund local expense",
+      "Trekking accessories, pony, palki or helicopter charges",
+      "Anything not mentioned in inclusions",
+    ],
+  },
+  {
+    id: 11,
+    slug: "tirthan-jibhi-weekend",
+    title: "Tirthan Jibhi Weekend",
+    location: "Tirthan Valley & Jibhi, Himachal Pradesh",
+    category: "Adventure",
+    type: "Domestic",
+    duration: "4 Nights / 5 Days",
+    price: "Rs. 6,499",
+    rating: 4.7,
+    image:
+      "https://images.unsplash.com/photo-1605640840605-14ac1855827b?auto=format&fit=crop&w=850&q=50",
+    description:
+      "Weekend Himachal escape with Tirthan Valley, waterfall visit, Jalori Pass, Serolsar Lake option and bonfire.",
+    overview:
+      "This Tirthan Jibhi weekend trip is made for travellers who want a scenic mountain break with riverside leisure, waterfall visit, Jalori Pass views, optional Serolsar Lake trek, bonfire and music.",
+    priceOptions: [
+      {
+        title: "Room Sharing",
+        options: ["Quad Sharing: Rs. 6,499", "Triple Sharing: Rs. 6,999", "Dual Sharing: Rs. 7,499"],
+      },
+    ],
+    paymentPolicy:
+      "Pay Rs. 2,000 per head to reserve your seat. Remaining amount is payable on the day of departure.",
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Departure from Delhi/Chandigarh",
+        details:
+          "Arrive at pickup point and start overnight journey to Tirthan Valley by tempo traveller or Volvo.",
+      },
+      {
+        day: "Day 2",
+        title: "Tirthan Local Sightseeing",
+        details:
+          "Arrive at camps, check in and freshen up. Relax by the riverside, then visit the waterfall and return for dinner and overnight stay.",
+      },
+      {
+        day: "Day 3",
+        title: "Jalori Pass and Serolsar Lake",
+        details:
+          "After breakfast drive to Jalori Pass for panoramic Himalayan views. You can also opt for Serolsar Lake trek, then return for bonfire, music, dinner and overnight stay.",
+      },
+      {
+        day: "Day 4",
+        title: "Mini Thailand, Chhoie Waterfall and Departure",
+        details:
+          "Wake up to mountain views, have breakfast and check out. Visit Mini Thailand and cover Chhoie Waterfall on the way before departing for Delhi around 2 PM.",
+      },
+      {
+        day: "Day 5",
+        title: "Reach Delhi",
+        details:
+          "Reach Delhi with memories from Tirthan Valley and Jibhi.",
+      },
+    ],
+    inclusions: [
+      "Tempo traveller or Volvo transport",
+      "Sightseeing as per itinerary",
+      "Bonfire and music",
+      "Stay in luxury hotel/homestay",
+      "2 breakfasts and 2 dinners",
+      "Professional guide",
+      "Travel insurance",
+      "24/7 customer support",
+    ],
+    exclusions: [
+      "Lunch on all days",
+      "Train and flight charges",
+      "Adventure sports activities",
+      "Food during travel time",
+      "Entry tickets",
+      "5% GST on total package",
+      "Anything not mentioned in inclusions",
+    ],
+  },
+  {
+    id: 12,
+    slug: "udaipur-mount-abu-tour",
+    title: "Udaipur Mount Abu Tour",
+    location: "Udaipur & Mount Abu, Rajasthan",
+    category: "Family",
+    type: "Domestic",
+    duration: "4 Nights / 5 Days",
+    price: "Rs. 6,499",
+    rating: 4.7,
+    image:
+      "https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&w=850&q=50",
+    description:
+      "Explore Udaipur lakes, royal sights and Mount Abu in a 5-day Rajasthan trip from Delhi.",
+    overview:
+      "This Udaipur Mount Abu package combines Udaipur sightseeing, City Palace, Fateh Sagar Lake, Bagore Ki Haveli, Mount Abu, Nakki Lake, Dilwara Jain Temples and more with Delhi to Delhi transport.",
+    priceOptions: [
+      {
+        title: "Room Sharing",
+        options: ["Quad Sharing: Rs. 6,499", "Triple Sharing: Rs. 6,999", "Double Sharing: Rs. 7,499"],
+      },
+    ],
+    paymentPolicy:
+      "Book your seat by depositing Rs. 2,000 per person. Remaining amount is payable on the day of departure.",
+    itinerary: [
+      {
+        day: "Day 1",
+        title: "Delhi to Udaipur Overnight Journey",
+        details:
+          "Board the traveller in the evening and begin the overnight journey from Delhi to Udaipur.",
+      },
+      {
+        day: "Day 2",
+        title: "Udaipur Sightseeing",
+        details:
+          "Reach Udaipur, check in and freshen up. Visit Jag Mandir, Fateh Sagar Lake, City Palace, Bagore Ki Haveli and return for dinner and overnight stay.",
+      },
+      {
+        day: "Day 3",
+        title: "Mount Abu Sightseeing",
+        details:
+          "After breakfast drive to Mount Abu. Visit Nakki Lake, Dilwara Jain Temples and Toad Rock, then return to Udaipur for overnight stay.",
+      },
+      {
+        day: "Day 4",
+        title: "Udaipur Sightseeing and Departure",
+        details:
+          "Visit Vintage Car Museum, Eklingji Temple, Doodh Talai Musical Garden, Jaisamand Lake and Mansapurna Karni Mata Temple. Depart for Delhi.",
+      },
+      {
+        day: "Day 5",
+        title: "Reach Delhi",
+        details:
+          "Reach Delhi by morning with wonderful Rajasthan travel memories.",
+      },
+    ],
+    inclusions: [
+      "Delhi to Delhi travel by cab/tempo/bus",
+      "2 nights stay at Udaipur",
+      "2 breakfasts and 2 dinners",
+      "Complete sightseeing",
+      "Welcome drink",
+      "Tour guide",
+      "Soft music night",
+      "24/7 customer support",
+    ],
+    exclusions: [
+      "Train and flight fares",
+      "5% GST",
+      "Lunch on all days",
+      "Mineral water",
+      "Luggage off-loading",
+      "Meals other than specified in inclusions",
+      "Personal and incidental expenses",
     ],
   },
 ];

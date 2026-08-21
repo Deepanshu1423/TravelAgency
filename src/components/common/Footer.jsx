@@ -110,7 +110,10 @@ const Footer = () => {
 
             <div className="mt-6 flex gap-3">
               <a
-                href="#"
+                href="https://www.facebook.com/profile.php?id=61593336815740"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Safar Junction Facebook profile"
                 className={`w-10 h-10 rounded-full flex items-center justify-center hover:bg-[#D4AF37] hover:text-[#071C2F] transition ${iconBox}`}
               >
                 <FaFacebookF />

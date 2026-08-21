@@ -243,6 +243,41 @@ Please share complete details.`;
               </p>
             </div>
 
+            {packageItem.priceOptions && (
+              <div className="bg-white rounded-[2rem] p-7 md:p-9 shadow border border-[#D4AF37]/20">
+                <h2 className="text-3xl font-bold text-[#071C2F]">
+                  Package Pricing
+                </h2>
+
+                <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-5">
+                  {packageItem.priceOptions.map((group) => (
+                    <div
+                      key={group.title}
+                      className="rounded-2xl border border-[#D4AF37]/20 bg-[#FFF8E7]/70 p-5"
+                    >
+                      <h3 className="font-bold text-[#071C2F]">
+                        {group.title}
+                      </h3>
+
+                      <div className="mt-4 space-y-2">
+                        {group.options.map((option) => (
+                          <p key={option} className="text-gray-600">
+                            {option}
+                          </p>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                {packageItem.paymentPolicy && (
+                  <p className="mt-6 rounded-2xl bg-[#071C2F] px-5 py-4 text-sm leading-6 text-white">
+                    {packageItem.paymentPolicy}
+                  </p>
+                )}
+              </div>
+            )}
+
             {/* Itinerary */}
             <div className="bg-white rounded-[2rem] p-7 md:p-9 shadow border border-[#D4AF37]/20">
               <h2 className="text-3xl font-bold text-[#071C2F]">
