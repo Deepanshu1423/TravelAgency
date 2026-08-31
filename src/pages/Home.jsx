@@ -5,19 +5,20 @@ import DestinationsShowcase from "../components/home/DestinationsShowcase";
 import Testimonials from "../components/home/Testimonials";
 import CTA from "../components/home/CTA";
 import SEO from "../components/common/SEO";
-import { buildOrganizationSchema } from "../utils/seoSchemas";
+import { buildOrganizationSchema, getSiteUrl } from "../utils/seoSchemas";
 
 const Home = () => {
+  const siteUrl = getSiteUrl();
   const structuredData = [
     buildOrganizationSchema(),
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       name: "Safar Junction",
-      url: "https://safarjunction.com",
+      url: siteUrl,
       potentialAction: {
         "@type": "SearchAction",
-        target: "https://safarjunction.com/packages?search={search_term_string}",
+        target: `${siteUrl}/packages?search={search_term_string}`,
         "query-input": "required name=search_term_string",
       },
     },

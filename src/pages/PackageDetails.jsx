@@ -13,12 +13,13 @@ import { packagesData } from "../data/packagesData";
 import PackageCard from "../components/packages/PackageCard";
 import { useTheme } from "../context/useTheme";
 import SEO from "../components/common/SEO";
-import { buildBreadcrumbSchema } from "../utils/seoSchemas";
+import { buildBreadcrumbSchema, getSiteUrl } from "../utils/seoSchemas";
 
 const PackageDetails = () => {
   const { id } = useParams();
   const { theme } = useTheme();
   const isLight = theme === "light";
+  const siteUrl = getSiteUrl();
 
   const packageItem = packagesData.find((item) => item.slug === id);
 
@@ -103,7 +104,7 @@ Please share complete details.`;
         priceCurrency: "INR",
         price: numericPrice || undefined,
         availability: "https://schema.org/InStock",
-        url: `https://safarjunction.com/packages/${packageItem.slug}`,
+        url: `${siteUrl}/packages/${packageItem.slug}`,
       },
       provider: {
         "@type": "TravelAgency",

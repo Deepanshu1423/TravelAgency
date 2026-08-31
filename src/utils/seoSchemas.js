@@ -1,5 +1,5 @@
 const SITE_NAME = "Safar Junction";
-const DEFAULT_SITE_URL = "https://safarjunction.com";
+const DEFAULT_SITE_URL = "https://www.safarjunction.in";
 
 export const getSiteUrl = () => {
   const envUrl = import.meta.env.VITE_SITE_URL;
@@ -27,7 +27,10 @@ export const buildOrganizationSchema = () => {
       addressCountry: "IN",
     },
     areaServed: ["India", "Dubai", "Maldives"],
-    sameAs: ["https://www.instagram.com/safarjunction_?igsh=eTl2M2t1ZHRuM3k4"],
+    sameAs: [
+      "https://www.facebook.com/profile.php?id=61593336815740",
+      "https://www.instagram.com/safarjunction_?igsh=eTl2M2t1ZHRuM3k4",
+    ],
   };
 };
 

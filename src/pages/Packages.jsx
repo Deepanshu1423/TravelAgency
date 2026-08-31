@@ -4,11 +4,12 @@ import { packagesData } from "../data/packagesData";
 import PackageCard from "../components/packages/PackageCard";
 import { useTheme } from "../context/useTheme";
 import SEO from "../components/common/SEO";
-import { buildBreadcrumbSchema } from "../utils/seoSchemas";
+import { buildBreadcrumbSchema, getSiteUrl } from "../utils/seoSchemas";
 
 const Packages = () => {
   const { theme } = useTheme();
   const isLight = theme === "light";
+  const siteUrl = getSiteUrl();
 
   const [searchText, setSearchText] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -33,7 +34,7 @@ const Packages = () => {
         "@type": "ListItem",
         position: index + 1,
         name: item.title,
-        url: `https://safarjunction.com/packages/${item.slug}`,
+        url: `${siteUrl}/packages/${item.slug}`,
       })),
     },
   ];
