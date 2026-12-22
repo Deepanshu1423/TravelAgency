@@ -1,0 +1,210 @@
+{
+  "chopta": {
+    "image": "/images/packages/chopta.jpg",
+    "alt": "Tungnath — destination photograph",
+    "credit": "Varun Shiv Kapur",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Tungnath_temple.jpg"
+  },
+  "triund": {
+    "image": "/images/packages/triund.jpg",
+    "alt": "Triund — destination photograph",
+    "credit": "Ashish Gupta from Noida, India",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Triund_(22356802630).jpg"
+  },
+  "udaipur": {
+    "image": "/images/packages/udaipur.jpg",
+    "alt": "Lake Pichola — destination photograph",
+    "credit": "Uri Sittan Tripo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Udaipur_Lake_India.JPG"
+  },
+  "jaisalmer": {
+    "image": "/images/packages/jaisalmer.jpg",
+    "alt": "Jaisalmer Fort — destination photograph",
+    "credit": "Gérard Janot",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaisalmer_forteresse.jpg"
+  },
+  "manali": {
+    "image": "/images/packages/manali.jpg",
+    "alt": "Manali, Himachal Pradesh — destination photograph",
+    "credit": "Neerajsinghazm",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Manali_City.jpg"
+  },
+  "kasol": {
+    "image": "/images/packages/kasol.jpg",
+    "alt": "Kasol — destination photograph",
+    "credit": "BenSalo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasol_mountain_view.jpg"
+  },
+  "jibhi": {
+    "image": "/images/packages/jibhi.jpg",
+    "alt": "Great Himalayan National Park — destination photograph",
+    "credit": "Suresh Karia",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Himalayn_National_Park_01.jpg"
+  },
+  "kashmir": {
+    "image": "/images/packages/kashmir.jpg",
+    "alt": "Dal Lake — destination photograph",
+    "credit": "Suhail Skindar Sofi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dal_Lake_Hazratbal_Srinagar.jpg"
+  },
+  "kedarnath": {
+    "image": "/images/packages/kedarnath.jpg",
+    "alt": "Kedarnath Temple — destination photograph",
+    "credit": "Shivam Kumar 766",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kedarnath_Temple_in_Rainy_season.jpg"
+  },
+  "badrinath": {
+    "image": "/images/packages/badrinath.jpg",
+    "alt": "Badrinath Temple — destination photograph",
+    "credit": "Anubha khare",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Badrinath_Temple_,_Uttarakhand.jpg"
+  },
+  "gangotri": {
+    "image": "/images/packages/gangotri.jpg",
+    "alt": "Gangotri — destination photograph",
+    "credit": "Dhwani Shree",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gangotri_(ganga_river).jpg"
+  },
+  "spiti": {
+    "image": "/images/packages/spiti.jpg",
+    "alt": "Chandra Taal — destination photograph",
+    "credit": "Lodhra",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chandratal_1.JPG"
+  },
+  "flowers": {
+    "image": "/images/packages/flowers.jpg",
+    "alt": "Valley of Flowers National Park — destination photograph",
+    "credit": "Original: Rohit Sharma Derivative work: UnpetitproleX",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Valley_of_flowers_national_park,_Uttarakhand,_India_03_(edit).jpg"
+  },
+  "jaipur": {
+    "image": "/images/packages/jaipur.jpg",
+    "alt": "Hawa Mahal — destination photograph",
+    "credit": "Chainwit.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:East_facade_Hawa_Mahal_Jaipur_from_ground_level_(July_2022)_-_img_01.jpg"
+  },
+  "andaman": {
+    "image": "/images/packages/andaman.jpg",
+    "alt": "Radhanagar Beach — destination photograph",
+    "credit": "Harvinder Chandigarh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Radha_Nagar_beach,_Havelock_Island,_Andamn,_India-_Sun_set_view.jpg"
+  },
+  "goa": {
+    "image": "/images/packages/goa.jpg",
+    "alt": "Palolem Beach — destination photograph",
+    "credit": "iMahesh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Palolem_Beach,_South_Goa.jpg"
+  },
+  "bhutan": {
+    "image": "/images/packages/bhutan.jpg",
+    "alt": "Paro Taktsang — destination photograph",
+    "credit": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg"
+  },
+  "vietnam": {
+    "image": "/images/packages/vietnam.jpg",
+    "alt": "Hạ Long Bay — destination photograph",
+    "credit": "Taewangkorea",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_in_2019.jpg"
+  },
+  "thailand": {
+    "image": "/images/packages/thailand.jpg",
+    "alt": "Wat Arun — destination photograph",
+    "credit": "Mastertongapollo",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg"
+  },
+  "bali": {
+    "image": "/images/packages/bali.jpg",
+    "alt": "Nusa Penida — destination photograph",
+    "credit": "Georgi Kovachev",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Broken_Bay,_Nusa_Penida.jpg"
+  },
+  "islands": {
+    "image": "/images/packages/islands.jpg",
+    "alt": "Ko Pha-ngan — destination photograph",
+    "credit": "Manfred Werner (User:Tsui",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Koh_Phangan01.jpg"
+  },
+  "bir": {
+    "image": "/images/packages/bir.jpg",
+    "alt": "Bir, Himachal Pradesh — destination photograph",
+    "credit": "Fredi Bach from Switzerland",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:An_aerial_view_of_Bir,_Kangra_valley_sights_nature_culture_Himachal_Pradesh_India_2015.jpg"
+  },
+  "winterSpiti": {
+    "image": "/images/packages/winterSpiti.jpg",
+    "alt": "Spiti — destination photograph",
+    "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to use my photos, but please mention me as the author. I would much appreciate if you send me an email tagooty@yahoo.com or write on my talk page, for my information. Please contact me before commercial use. Please do not upload an edited image here without consulting me. I would like to make corrections only at my own source to ensure that the changes improve the image and are preserved.Otherwise you may upload an edited image with a new name. Please use one of the templates derivative or extract.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg"
+  },
+  "auli": {
+    "image": "/images/packages/auli.jpg",
+    "alt": "Auli, India — destination photograph",
+    "credit": "Vaibhav 369",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Auli_Himalayas.jpg"
+  },
+  "dubai": {
+    "image": "/images/packages/dubai.jpg",
+    "alt": "Burj Khalifa — destination photograph",
+    "credit": "imran shahabuddin",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Burj_Khalifa_(worlds_tallest_building)_and_the_Dubai_skyline_(25781049892).jpg"
+  },
+  "maldives": {
+    "image": "/images/packages/maldives.jpg",
+    "alt": "Meeru Island — destination photograph",
+    "credit": "Uxbona",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maldives_Meeru_island_166.jpg"
+  }
+}

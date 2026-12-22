@@ -20,7 +20,7 @@ const FeaturedPackages = () => {
         isLight ? "bg-[#F8FAFC]" : "bg-[#FFF8E7]"
       }`}
     >
-      <div className="max-w-7xl mx-auto">
+      <div className="max-w-[1600px] mx-auto">
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto">
           <p className="text-[#D4AF37] uppercase tracking-[0.25em] text-sm font-semibold">
@@ -62,10 +62,13 @@ const FeaturedPackages = () => {
               1024: {
                 slidesPerView: 3,
               },
+              1280: {
+                slidesPerView: 4,
+              },
             }}
             className="featured-package-swiper pb-14"
           >
-            {packagesData.map((item) => (
+            {packagesData.filter((item) => item.featured).map((item) => (
               <SwiperSlide key={item.id} className="h-auto">
                 <PackageCard item={item} />
               </SwiperSlide>

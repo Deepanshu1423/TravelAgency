@@ -21,7 +21,7 @@ const PackageDetails = () => {
   const isLight = theme === "light";
   const siteUrl = getSiteUrl();
 
-  const packageItem = packagesData.find((item) => item.slug === id);
+  const packageItem = packagesData.find((item) => item.slug === id || item.legacySlugs?.includes(id));
 
   if (!packageItem) {
     return (
@@ -80,7 +80,7 @@ Please share complete details.`;
     ? "bg-[#F8FAFC] text-[#071C2F]"
     : "bg-[#071C2F] text-white";
   const mutedText = isLight ? "text-gray-600" : "text-gray-200";
-  const numericPrice = packageItem.price.replace(/[^\d]/g, "");
+  const numericPrice = packageItem.priceValue ?? packageItem.price.replace(/[^\d]/g, "");
   const structuredData = [
     buildBreadcrumbSchema([
       { name: "Home", path: "/" },
@@ -99,13 +99,13 @@ Please share complete details.`;
         name: day.day,
         description: `${day.title}: ${day.details}`,
       })),
-      offers: {
+      offers: numericPrice ? {
         "@type": "Offer",
         priceCurrency: "INR",
-        price: numericPrice || undefined,
+        price: numericPrice,
         availability: "https://schema.org/InStock",
         url: `${siteUrl}/packages/${packageItem.slug}`,
-      },
+      } : undefined,
       provider: {
         "@type": "TravelAgency",
         name: "Safar Junction",
@@ -128,7 +128,7 @@ Please share complete details.`;
       <div className={`relative min-h-[70vh] overflow-hidden ${bannerBg}`}>
         <img
           src={packageItem.image}
-          alt={packageItem.title}
+          alt={packageItem.imageAlt || packageItem.title}
           className={`absolute inset-0 w-full h-full object-cover ${
             isLight ? "opacity-20" : "opacity-35"
           }`}
@@ -210,9 +210,9 @@ Please share complete details.`;
                   value: packageItem.duration,
                 },
                 {
-                  icon: <FaStar />,
-                  label: "Rating",
-                  value: packageItem.rating,
+                  icon: packageItem.rating ? <FaStar /> : <FaMapMarkerAlt />,
+                  label: packageItem.rating ? "Rating" : "Travel Type",
+                  value: packageItem.rating || packageItem.type,
                 },
                 {
                   icon: <FaRupeeSign />,
@@ -242,9 +242,14 @@ Please share complete details.`;
               <p className="mt-5 text-gray-600 leading-8">
                 {packageItem.overview}
               </p>
+              {packageItem.durationNote && <p className="mt-4 text-sm leading-6 text-gray-500">{packageItem.durationNote}</p>}
+              {packageItem.highlights?.length > 0 && <div className="mt-6 flex flex-wrap gap-2">{packageItem.highlights.map((highlight) => <span key={highlight} className="rounded-full bg-[#FFF8E7] px-3 py-2 text-xs font-medium text-[#071C2F]">{highlight}</span>)}</div>}
+              {packageItem.photoCredit && <p className="mt-6 text-xs leading-5 text-gray-500">Photo: <a href={packageItem.photoCredit.source} target="_blank" rel="noreferrer" className="underline">{packageItem.photoCredit.credit}</a>{' · '}<a href={packageItem.photoCredit.licenseUrl || packageItem.photoCredit.source} target="_blank" rel="noreferrer" className="underline">{packageItem.photoCredit.license}</a>{' · Cropped for display'}</p>}
             </div>
 
-            {packageItem.priceOptions && (
+            {packageItem.departures && <div className="rounded-[2rem] border border-[#D4AF37]/20 bg-white p-7 shadow md:p-9"><h2 className="text-2xl font-bold text-[#071C2F]">Departures</h2><div className="mt-5 space-y-3">{packageItem.departures.length ? packageItem.departures.map((departure) => <p key={`${departure.edition}-${departure.startDate}`} className="rounded-2xl bg-[#FFF8E7] p-4 text-sm text-[#071C2F]"><strong>{departure.label}</strong><br />{new Date(`${departure.startDate}T00:00:00+05:30`).toLocaleDateString('en-IN', {day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kolkata'})} – {new Date(`${departure.endDate}T00:00:00+05:30`).toLocaleDateString('en-IN', {day:'numeric',month:'short',year:'numeric',timeZone:'Asia/Kolkata'})}<br /><span className="text-gray-600">Proposed dates · confirm availability before booking.</span></p>) : <p className="text-sm text-gray-600">Contact Safar Junction for confirmed departure dates and availability.</p>}</div></div>}
+
+            {packageItem.priceOptions?.length > 0 && (
               <div className="bg-white rounded-[2rem] p-7 md:p-9 shadow border border-[#D4AF37]/20">
                 <h2 className="text-3xl font-bold text-[#071C2F]">
                   Package Pricing
@@ -266,6 +271,7 @@ Please share complete details.`;
                             {option}
                           </p>
                         ))}
+                        {group.note && <p className="mt-3 text-xs leading-5 text-gray-500">{group.note}</p>}
                       </div>
                     </div>
                   ))}
@@ -309,6 +315,8 @@ Please share complete details.`;
                 ))}
               </div>
             </div>
+
+            {packageItem.importantNotes?.length > 0 && <div className="rounded-[2rem] border border-[#D4AF37]/20 bg-white p-7 shadow md:p-9"><h2 className="text-2xl font-bold text-[#071C2F]">Important Trip Details</h2><ul className="mt-5 list-disc space-y-3 pl-5 text-sm leading-7 text-gray-600">{packageItem.importantNotes.map((note) => <li key={note}>{note}</li>)}</ul></div>}
 
             {/* Inclusions / Exclusions */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
@@ -362,6 +370,7 @@ Please share complete details.`;
               </p>
 
               <h2 className="mt-2 text-4xl font-bold">{packageItem.price}</h2>
+              {packageItem.priceNote && <p className={`mt-3 text-xs leading-6 ${isLight ? 'text-gray-600' : 'text-gray-300'}`}>{packageItem.priceNote}</p>}
 
               <p
                 className={`mt-4 leading-7 ${

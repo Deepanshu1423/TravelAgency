@@ -1,116 +1,142 @@
 import { Link } from "react-router-dom";
 import {
-  FaArrowRight,
+  FaCalendarAlt,
+  FaCheckCircle,
   FaClock,
   FaMapMarkerAlt,
   FaStar,
   FaWhatsapp,
 } from "react-icons/fa";
-import { useTheme } from "../../context/useTheme";
+
+const formatMoney = (value) => `₹ ${value.toLocaleString("en-IN")}`;
+
+const compactDuration = (item) => {
+  const nights = item.nights ?? item.duration.match(/(\d+)\s*Nights?/i)?.[1];
+  const days = item.days ?? item.duration.match(/(\d+)\s*Days?/i)?.[1];
+  return nights && days ? `${nights}N/${days}D` : item.duration;
+};
+
+const routeLabel = (item) => {
+  if (item.cardRoute) return item.cardRoute;
+  if (!item.route) return item.location;
+  const stops = item.route.split(/\s*→\s*/);
+  return stops.length > 1 ? `${stops[0]} to ${stops.at(-1)}` : item.route;
+};
+
+const departureLabel = (item) => {
+  if (item.departureLabel) return item.departureLabel;
+  if (!item.departures?.length) return null;
+  const months = [...new Set(item.departures.flatMap((departure) =>
+    [departure.startDate, departure.endDate].map((date) =>
+      new Date(`${date}T00:00:00+05:30`).toLocaleDateString("en-IN", {
+        month: "short",
+        timeZone: "Asia/Kolkata",
+      }),
+    ),
+  ))];
+  return months.join(" – ");
+};
 
 const PackageCard = ({ item }) => {
-  const { theme } = useTheme();
-  const isLight = theme === "light";
+  if (!item) return null;
 
-  // Safety: agar item undefined aa jaye to error nahi aayega
-  if (!item) {
-    return null;
-  }
-
-  const whatsappNumber = "918882128135";
-
-  const message = `Hello Safar Junction, I want to enquire about ${item.title}. Please share package details.`;
-
-  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(
-    message
+  const whatsappLink = `https://wa.me/918882128135?text=${encodeURIComponent(
+    `Hello Safar Junction, I want to enquire about ${item.title}. Please share package details.`,
   )}`;
+  const destination = (item.destination || item.shortTitle || item.location)
+    .split(/\s*(?:,|&|–)\s*/)[0];
+  const badge = item.badge || (item.featured ? "Featured" : item.type);
+  const departure = departureLabel(item);
+  const route = routeLabel(item);
+  const hasPrice = typeof item.priceValue === "number";
+  const hasDiscount = hasPrice && item.originalPrice > item.priceValue;
+  const savings = hasDiscount ? item.originalPrice - item.priceValue : 0;
 
   return (
-    <div
-      className={`premium-card group rounded-[2rem] overflow-hidden shadow-lg hover:shadow-2xl transition border border-[#D4AF37]/20 ${
-        isLight ? "bg-white" : "bg-white"
-      }`}
-    >
-      {/* Image Section */}
-      <div className="relative h-64 overflow-hidden">
+    <article className="package-poster">
+      <Link
+        to={`/packages/${item.slug}`}
+        className="package-poster__link"
+        aria-label={`View ${item.title} package details`}
+      >
         <img
           src={item.image}
-          alt={item.title}
-          className="w-full h-full object-cover group-hover:scale-110 transition duration-700"
+          alt={item.imageAlt || item.title}
+          className="package-poster__image"
           loading="lazy"
           decoding="async"
-          width="850"
-          height="420"
+          width="960"
+          height="1280"
         />
+        <span className="package-poster__shade" aria-hidden="true" />
 
-        <div className="absolute inset-0 bg-gradient-to-t from-[#071C2F]/85 via-transparent to-transparent"></div>
+        <span className="package-poster__badge">
+          {item.featured && <FaCheckCircle aria-hidden="true" />}
+          {badge}
+        </span>
 
-        <div className="absolute top-5 left-5 flex gap-2 flex-wrap">
-          <span className="bg-[#D4AF37] text-[#071C2F] px-4 py-1 rounded-full text-xs font-bold">
-            {item.category}
+        <div className="package-poster__masthead" aria-hidden="true">
+          <span className="package-poster__brand">Safar Junction</span>
+          <span className="package-poster__destination">{destination}</span>
+          <span className="package-poster__edition">
+            {item.isFestive ? "Christmas & New Year Special" : item.category}
+          </span>
+        </div>
+
+        <div className="package-poster__content">
+          <h3 className="package-poster__title" title={item.title}>
+            {item.shortTitle || item.title}
+          </h3>
+
+          <span className="package-poster__route" title={route}>
+            <FaMapMarkerAlt aria-hidden="true" />
+            <span>{route}</span>
           </span>
 
-          <span className="bg-white/90 text-[#071C2F] px-4 py-1 rounded-full text-xs font-bold">
-            {item.type}
-          </span>
-        </div>
-
-        <div className="absolute bottom-5 left-5 right-5">
-          <h3 className="text-2xl font-bold text-white">{item.title}</h3>
-
-          <p className="mt-2 flex items-center gap-2 text-sm text-gray-200">
-            <FaMapMarkerAlt className="text-[#D4AF37]" />
-            {item.location}
-          </p>
-        </div>
-      </div>
-
-      {/* Content Section */}
-      <div className="p-6">
-        <div className="flex items-center justify-between gap-4">
-          <p className="flex items-center gap-2 text-sm text-gray-600">
-            <FaClock className="text-[#D4AF37]" />
-            {item.duration}
-          </p>
-
-          <p className="flex items-center gap-1 text-sm font-semibold text-[#071C2F]">
-            <FaStar className="text-[#D4AF37]" />
-            {item.rating}
-          </p>
-        </div>
-
-        <p className="mt-4 text-gray-600 text-sm leading-6">
-          {item.description}
-        </p>
-
-        <div className="mt-6 flex items-center justify-between">
-          <div>
-            <p className="text-xs text-gray-500">Starting from</p>
-            <h4 className="text-2xl font-bold text-[#071C2F]">
-              {item.price}
-            </h4>
+          <div className="package-poster__meta">
+            <span><FaClock aria-hidden="true" />{compactDuration(item)}</span>
+            {departure && <span><FaCalendarAlt aria-hidden="true" />{departure}</span>}
+            {hasDiscount && (
+              <span className="package-poster__saving">
+                <strong>{formatMoney(savings)}</strong> OFF
+              </span>
+            )}
           </div>
 
-          <a
-            href={whatsappLink}
-            target="_blank"
-            rel="noreferrer"
-            className="w-11 h-11 rounded-full bg-[#25D366] text-white flex items-center justify-center hover:scale-110 transition"
-            title="WhatsApp Enquiry"
-          >
-            <FaWhatsapp />
-          </a>
+          <div className="package-poster__footer">
+            <div className="package-poster__pricing">
+              <span className="package-poster__price-label">Starting from / person</span>
+              <div className="package-poster__prices">
+                {hasDiscount && <del>{formatMoney(item.originalPrice)}</del>}
+                <strong>{hasPrice ? formatMoney(item.priceValue) : item.price}</strong>
+              </div>
+            </div>
+            {item.rating && (
+              <span className="package-poster__rating" aria-label={`Rated ${item.rating} out of 5`}>
+                <span aria-hidden="true">{Array.from({ length: 5 }, (_, index) => <FaStar key={index} />)}</span>
+                <span>{item.rating}/5</span>
+              </span>
+            )}
+          </div>
+          {item.collections?.includes("festive") && (
+            <p className="package-poster__price-note">
+              {item.priceNote.startsWith("Standard") ? "Standard tariff · festive supplement may apply" : "Festive tariff"} · +5% GST
+            </p>
+          )}
         </div>
+      </Link>
 
-        <Link
-          to={`/packages/${item.slug}`}
-          className="shine-btn mt-6 inline-flex items-center justify-center gap-2 w-full border border-[#071C2F] text-[#071C2F] py-3 rounded-full font-semibold hover:bg-[#071C2F] hover:text-white transition"
-        >
-          View Details
-          <FaArrowRight />
-        </Link>
-      </div>
-    </div>
+      <a
+        href={whatsappLink}
+        target="_blank"
+        rel="noreferrer"
+        className="package-poster__whatsapp"
+        aria-label={`Enquire about ${item.title} on WhatsApp`}
+        title="Enquire on WhatsApp"
+      >
+        <FaWhatsapp aria-hidden="true" />
+      </a>
+    </article>
   );
 };
 

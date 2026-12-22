@@ -3,7 +3,7 @@
   <url>
     <loc>https://www.safarjunction.in/</loc>
     <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.safarjunction.in/packages</loc>
@@ -11,12 +11,72 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.safarjunction.in/gallery</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/contact</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/privacy-policy</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/terms-and-conditions</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/chopta-tungnath-chandrashila</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/udaipur-mount-abu-escape</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/mcleodganj-dharamshala-triund</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/jaisalmer-desert-experience</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/manali-solang-valley-escape</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/jibhi-tirthan-valley</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/manali-rohtang-kasol</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/kashmir-explorer</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://www.safarjunction.in/packages/kedarnath-yatra</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.safarjunction.in/packages/do-dham-yatra-kedarnath-badrinath</loc>
+    <loc>https://www.safarjunction.in/packages/do-dham-yatra</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -26,27 +86,127 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.safarjunction.in/packages/tirthan-jibhi-weekend</loc>
+    <loc>https://www.safarjunction.in/packages/spiti-valley-with-chandratal</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.safarjunction.in/packages/udaipur-mount-abu-tour</loc>
+    <loc>https://www.safarjunction.in/packages/valley-of-flowers-hemkund-sahib</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.safarjunction.in/packages/goa-holiday</loc>
+    <loc>https://www.safarjunction.in/packages/goa-beach-escape</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/discover-bhutan</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/wonders-of-vietnam</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/exotic-thailand</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/enchanting-bali</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/bhutan-christmas-new-year-special</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/thailand-full-moon-christmas-new-year</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/manali-solang-weekend-trip</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/manali-kasol-jibhi</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/himachal-manali-kasol-jibhi-tirthan</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/kashmir-winter-backpacking</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/tirthan-jibhi-raghupur-shoja</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/himachal-mcleodganj-bir-tirthan</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/mcleodganj-triund-camping</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/mcleodganj-bir-billing-escape</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/kashmir-valley-experience</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/manali-kasol-solang-adventure</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/jaisalmer-desert-golden-city</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/chopta-tungnath-chandrashila-festive</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/spiti-winter-chitkul-kaza-kalpa</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/auli-snow-skiing-escape</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.safarjunction.in/packages/chopta-tungnath-auli-snow</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.safarjunction.in/packages/dubai-tour</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.safarjunction.in/packages/manali-adventure</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -61,23 +221,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.safarjunction.in/gallery</loc>
+    <loc>https://www.safarjunction.in/packages/andaman-island-tour</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.safarjunction.in/contact</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://www.safarjunction.in/privacy-policy</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
-  </url>
-  <url>
-    <loc>https://www.safarjunction.in/terms-and-conditions</loc>
-    <changefreq>yearly</changefreq>
-    <priority>0.4</priority>
+    <priority>0.8</priority>
   </url>
 </urlset>

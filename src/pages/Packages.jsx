@@ -1,4 +1,5 @@
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
+import { useSearchParams } from "react-router-dom";
 import { FaSearch, FaTimes } from "react-icons/fa";
 import { packagesData } from "../data/packagesData";
 import PackageCard from "../components/packages/PackageCard";
@@ -11,9 +12,7 @@ const Packages = () => {
   const isLight = theme === "light";
   const siteUrl = getSiteUrl();
 
-  const [searchText, setSearchText] = useState("");
-  const [selectedCategory, setSelectedCategory] = useState("All");
-  const [selectedType, setSelectedType] = useState("All");
+  const [searchParams, setSearchParams] = useSearchParams();
 
   const categories = [
     "All",
@@ -21,6 +20,19 @@ const Packages = () => {
   ];
 
   const types = ["All", ...new Set(packagesData.map((item) => item.type))];
+  const searchText = searchParams.get("search") || "";
+  const selectedCategory = categories.includes(searchParams.get("category")) ? searchParams.get("category") : "All";
+  const selectedType = types.find((type) => type.toLowerCase() === searchParams.get("type")?.toLowerCase()) || "All";
+  const selectedCollection = ["Regular", "Festive"].includes(searchParams.get("collection")) ? searchParams.get("collection") : "All";
+
+  const updateFilter = (key, value) => {
+    setSearchParams((previous) => {
+      const next = new URLSearchParams(previous);
+      if (!value || value === "All") next.delete(key);
+      else next.set(key, key === "type" ? value.toLowerCase() : value);
+      return next;
+    }, { replace: true });
+  };
   const structuredData = [
     buildBreadcrumbSchema([
       { name: "Home", path: "/" },
@@ -54,14 +66,13 @@ const Packages = () => {
 
       const matchesType = selectedType === "All" || item.type === selectedType;
 
-      return matchesSearch && matchesCategory && matchesType;
+      const matchesCollection = selectedCollection === 'All' || (selectedCollection === 'Festive' ? item.isFestive : !item.isFestive);
+      return matchesSearch && matchesCategory && matchesType && matchesCollection;
     });
-  }, [searchText, selectedCategory, selectedType]);
+  }, [searchText, selectedCategory, selectedType, selectedCollection]);
 
   const clearFilters = () => {
-    setSearchText("");
-    setSelectedCategory("All");
-    setSelectedType("All");
+    setSearchParams({});
   };
 
   return (
@@ -71,7 +82,7 @@ const Packages = () => {
       }`}
     >
       <SEO
-        title="Tour Packages in India and Abroad"
+        title={selectedType === "All" ? "Tour Packages in India and Abroad" : `${selectedType} Tour Packages`}
         description="Browse Safar Junction travel packages including domestic tours, international holidays, pilgrimage yatra, honeymoon trips, family vacations and adventure packages."
         keywords="tour packages, domestic tour packages, international holiday packages, pilgrimage yatra packages, honeymoon packages, family tour packages"
         structuredData={structuredData}
@@ -113,7 +124,7 @@ const Packages = () => {
           </p>
 
           <h1 className="mt-4 text-4xl md:text-6xl font-bold">
-            Find Your Perfect Travel Plan
+            {selectedType === "All" ? "Find Your Perfect Travel Plan" : `${selectedType} Travel Packages`}
           </h1>
 
           <p
@@ -138,6 +149,9 @@ const Packages = () => {
           <div className="absolute -bottom-16 -left-16 w-48 h-48 bg-[#071C2F]/10 rounded-full blur-3xl"></div>
 
           <div className="relative z-10">
+            <div className="mb-5 flex flex-wrap gap-2" role="group" aria-label="Package collection">
+              {['All', 'Regular', 'Festive'].map((collection) => <button key={collection} onClick={() => updateFilter("collection", collection)} aria-pressed={selectedCollection === collection} className={`rounded-full px-5 py-2.5 text-sm font-semibold transition ${selectedCollection === collection ? 'bg-[#071C2F] text-white' : 'bg-[#FFF8E7] text-[#071C2F] hover:bg-[#F1E5BD]'}`}>{collection === 'All' ? 'All Packages' : collection === 'Festive' ? 'Christmas & New Year' : 'Regular Trips'}</button>)}
+            </div>
             <div className="grid grid-cols-1 lg:grid-cols-4 gap-4">
               {/* Search */}
               <div className="lg:col-span-2 relative">
@@ -145,8 +159,9 @@ const Packages = () => {
 
                 <input
                   type="text"
+                  aria-label="Search packages"
                   value={searchText}
-                  onChange={(e) => setSearchText(e.target.value)}
+                  onChange={(e) => updateFilter("search", e.target.value)}
                   placeholder="Search by package, location or category..."
                   className="w-full pl-11 pr-4 py-3 rounded-full border border-[#D4AF37]/20 outline-none focus:border-[#D4AF37] bg-[#FFF8E7]/70 shadow-sm focus:shadow-md transition text-[#071C2F]"
                 />
@@ -155,7 +170,8 @@ const Packages = () => {
               {/* Category */}
               <select
                 value={selectedCategory}
-                onChange={(e) => setSelectedCategory(e.target.value)}
+                aria-label="Package category"
+                onChange={(e) => updateFilter("category", e.target.value)}
                 className="w-full px-4 py-3 rounded-full border border-[#D4AF37]/20 outline-none focus:border-[#D4AF37] bg-[#FFF8E7]/70 shadow-sm focus:shadow-md transition text-[#071C2F]"
               >
                 {categories.map((category) => (
@@ -168,7 +184,8 @@ const Packages = () => {
               {/* Type */}
               <select
                 value={selectedType}
-                onChange={(e) => setSelectedType(e.target.value)}
+                aria-label="Travel type"
+                onChange={(e) => updateFilter("type", e.target.value)}
                 className="w-full px-4 py-3 rounded-full border border-[#D4AF37]/20 outline-none focus:border-[#D4AF37] bg-[#FFF8E7]/70 shadow-sm focus:shadow-md transition text-[#071C2F]"
               >
                 {types.map((type) => (
@@ -190,7 +207,7 @@ const Packages = () => {
 
               {(searchText ||
                 selectedCategory !== "All" ||
-                selectedType !== "All") && (
+                selectedType !== "All" || selectedCollection !== "All") && (
                 <button
                   onClick={clearFilters}
                   className="inline-flex items-center gap-2 text-sm font-bold text-[#071C2F] bg-[#FFF8E7] border border-[#D4AF37]/30 px-4 py-2 rounded-full hover:bg-[#D4AF37] hover:text-[#071C2F] transition"
@@ -205,9 +222,9 @@ const Packages = () => {
       </div>
 
       {/* Cards */}
-      <div className="max-w-7xl mx-auto px-5 py-16">
+      <div className="max-w-[1600px] mx-auto px-5 py-12 md:py-16">
         {filteredPackages.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
             {filteredPackages.map((item) => (
               <PackageCard key={item.id} item={item} />
             ))}
