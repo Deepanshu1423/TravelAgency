@@ -3,6 +3,7 @@ import FeaturedPackages from "../components/home/FeaturedPackages";
 import WhyChooseUs from "../components/home/WhyChooseUs";
 import DestinationsShowcase from "../components/home/DestinationsShowcase";
 import Testimonials from "../components/home/Testimonials";
+import ClientMemories from "../components/home/ClientMemories";
 import CTA from "../components/home/CTA";
 import SEO from "../components/common/SEO";
 import { buildOrganizationSchema, getSiteUrl } from "../utils/seoSchemas";
@@ -36,6 +37,7 @@ const Home = () => {
       <FeaturedPackages />
       <WhyChooseUs />
       <DestinationsShowcase />
+      <ClientMemories />
       <Testimonials />
       <CTA />
     </>
